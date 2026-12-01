@@ -1,0 +1,9 @@
+# Normalise line endings in the repository; keep Windows endings for PowerShell.
+* text=auto eol=lf
+*.ps1 text eol=crlf
+
+# Binary assets
+*.png binary
+*.ico binary
+*.icns binary
+*.mp4 binary
