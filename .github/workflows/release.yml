@@ -3,7 +3,7 @@ name: Release
 # Builds the Windows installer and attaches it to a GitHub release.
 #
 # Start it either way:
-#   - push a version tag:   git tag v0.1.0 && git push origin v0.1.0
+#   - push a version tag:   git tag v0.1.1 && git push origin v0.1.1
 #   - or press "Run workflow" on the Actions tab; the commit you pick is tagged for you.
 #
 # The tag must match the version in package.json, src-tauri/Cargo.toml and src-tauri/tauri.conf.json.

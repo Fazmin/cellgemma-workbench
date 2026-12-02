@@ -1,6 +1,6 @@
 [package]
 name = "cellgemma-workbench"
-version = "0.1.0"
+version = "0.1.1"
 description = "Desktop workbench for running Google DeepMind's CellGemma locally"
 authors = ["Fazmin"]
 license = "Apache-2.0"
