@@ -66,6 +66,28 @@ or llama.cpp build, regenerate the recipe with `scripts/make_recipe.py` and repe
 Match the style of the surrounding code: Svelte 5 runes in the interface, small typed commands in
 `src-tauri/src/commands.rs`, and plain-language text in the interface.
 
+## Make a release
+
+GitHub Actions builds the Windows installer and attaches it to a release
+(`.github/workflows/release.yml`).
+
+1. Set the new version in all three of `package.json`, `src-tauri/Cargo.toml` and
+   `src-tauri/tauri.conf.json`, then commit and push to `main`.
+2. Tag the commit and push the tag:
+
+   ```powershell
+   git tag v0.2.0
+   git push origin v0.2.0
+   ```
+
+   Or open the **Actions** tab, choose **Release** and press **Run workflow**.
+3. After about 30 minutes a draft release appears under **Releases** with
+   `CellGemma-Workbench_0.2.0_x64-setup.exe`. Download it, check that it installs and starts,
+   then press **Publish release**.
+
+The workflow runs the usual checks first, and stops if the tag and the three version numbers
+don't match.
+
 ## Contributors
 
 Add yourself to the Contributors section of `README.md` in your first pull request.

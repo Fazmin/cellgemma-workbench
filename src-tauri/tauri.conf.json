@@ -42,6 +42,12 @@
       "icons/icon.icns",
       "icons/icon.ico"
     ],
+    "windows": {
+      "nsis": {
+        "installerIcon": "icons/icon.ico",
+        "uninstallerIcon": "icons/icon.ico"
+      }
+    },
     "publisher": "Fazmin",
     "copyright": "Copyright 2026 Fazmin and the CellGemma Workbench contributors",
     "license": "Apache-2.0",

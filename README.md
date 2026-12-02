@@ -16,6 +16,7 @@ on or off when a cell is treated. You describe a treatment, pick a cell, and the
 expects to go up or down, with predicted fold changes. Everything runs locally on your GPU: no cloud account,
 no data leaves your machine.
 
+[![Download the latest release](https://img.shields.io/github/v/release/Fazmin/cellgemma-workbench?label=download&color=1b2228)](https://github.com/Fazmin/cellgemma-workbench/releases/latest)
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-1b2228)](LICENSE)
 ![Platform: Windows](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-1b2228)
 
@@ -47,8 +48,10 @@ no data leaves your machine.
 
 ## Get started
 
-1. **Install the app.** Download `CellGemma Workbench_x.y.z_x64-setup.exe` from this repository's
-   Releases page and run it, or [build it from source](#build-from-source).
+1. **Install the app.** Download `CellGemma-Workbench_x.y.z_x64-setup.exe` from the
+   [latest release](https://github.com/Fazmin/cellgemma-workbench/releases/latest) and run it, or
+   [build it from source](#build-from-source). The installer is not code-signed yet, so Windows may say
+   "Windows protected your PC". Click **More info**, then **Run anyway**.
 2. **Click Install.** On first launch the app sets itself up in one step:
    - finds your graphics card and downloads the matching [llama.cpp](https://github.com/ggml-org/llama.cpp) engine;
    - downloads CellGemma from Hugging Face and checks every file against its published checksum;
